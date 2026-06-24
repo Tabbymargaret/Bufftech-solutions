@@ -1,0 +1,147 @@
+/** Site-wide content and configuration */
+
+export const SITE = {
+  name: "Bufftech Solutions",
+  tagline: "Quality Products. Professional Service. Total Protection.",
+  phone: "+254 724 544 024",
+  phoneHref: "tel:+254724544024",
+  whatsappHref:
+    "https://wa.me/254724544024?text=Hello%20Bufftech%20Solutions%2C%20I%27d%20like%20a%20free%20quote.",
+  location: "Nairobi, Kenya",
+};
+
+export const NAV_LINKS = [
+  { label: "Services", href: "#services" },
+  { label: "About Us", href: "#about" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const HERO = {
+  title: "Smart Security. Stronger Business.",
+  subtitle:
+    "End-to-End Enterprise IT Solutions and Advanced Physical Security Systems tailored for Homes, Businesses, and Institutions.",
+  primaryCta: { label: "Explore Services", href: "#services" },
+  secondaryCta: { label: "Talk to an Expert", href: "#contact" },
+};
+
+export const SERVICES = {
+  label: "What We Offer",
+  title: "Comprehensive IT & Security Services",
+  subtitle:
+    "From physical surveillance to cloud infrastructure — integrated solutions built for reliability and scale.",
+  groups: [
+    {
+      id: "security",
+      category: "Smart Security & Surveillance",
+      title: "Advanced Physical Security",
+      items: [
+        {
+          icon: "cctv",
+          title: "High-Definition CCTV Solutions",
+          description:
+            "Homes, Business, and Institution Security with remote viewing, reliable storage, and expert installation.",
+        },
+        {
+          icon: "lock",
+          title: "All-in-One Access Control",
+          description:
+            "Flexible management featuring Card, PIN code, and Fingerprint authentication.",
+        },
+        {
+          icon: "intercom",
+          title: "Video Intercom Systems",
+          description:
+            "Convenient indoor stations and mobile app integration via Hik-Connect/HikCentral.",
+        },
+        {
+          icon: "shield",
+          title: "Vandal-Proof Hardware",
+          description:
+            "Robust IP65 & IK09 rated weather-proof and impact-resistant terminals.",
+        },
+      ],
+    },
+    {
+      id: "it",
+      category: "Enterprise IT Solutions",
+      title: "Managed IT & Cloud Computing",
+      items: [
+        {
+          icon: "consulting",
+          title: "IT Consulting on Enterprise Solutions",
+          description: "Strategic advice and roadmaps tailored to business goals.",
+        },
+        {
+          icon: "cloud",
+          title: "Cloud Computing",
+          description: "Scalable architecture across AWS, Microsoft Azure, and GCP.",
+        },
+        {
+          icon: "microsoft365",
+          title: "Microsoft 365 & CoreView Management",
+          description:
+            "Boost productivity and optimize/secure your tenant environment.",
+        },
+        {
+          icon: "identity",
+          title: "Identity & Access Management",
+          description: "Secure access control for enterprise infrastructure.",
+        },
+        {
+          icon: "server",
+          title: "Digital Modern Workplace & ICT Training",
+          description: "Practical training and tools for digital transformation.",
+        },
+      ],
+    },
+  ],
+};
+
+export const VALUE_PROPOSITION = {
+  label: "Why Bufftech Solutions",
+  title: "Built on Trust, Delivered with Precision",
+  subtitle:
+    "We combine deep technical expertise with a commitment to outcomes that matter to your business.",
+  items: [
+    {
+      icon: "expertTeam",
+      title: "Expert Team",
+      description: "Professional guidance and seamless deployment",
+    },
+    {
+      icon: "provenSolutions",
+      title: "Proven Solutions",
+      description: "Reliable, field-tested systems",
+    },
+    {
+      icon: "fastResponse",
+      title: "Fast Response",
+      description: "Dedicated support when you need it quickly",
+    },
+    {
+      icon: "measurableResults",
+      title: "Measurable Results",
+      description: "Transforming and powering your business efficiently",
+    },
+  ],
+};
+
+export const ABOUT = {
+  label: "About Us",
+  title: "Your Partner in Security & Technology",
+  description:
+    "Bufftech Solutions delivers integrated IT and physical security services across Nairobi and beyond. We work with homes, businesses, and institutions to design, deploy, and support systems that protect assets and accelerate growth.",
+  stats: [
+    { value: "10+", label: "Years Experience" },
+    { value: "500+", label: "Projects Delivered" },
+    { value: "24/7", label: "Support Available" },
+    { value: "100%", label: "Client Focused" },
+  ],
+};
+
+export const FOOTER = {
+  description:
+    "From enterprise cloud infrastructure to advanced surveillance systems — we provide end-to-end solutions that keep your business secure and running at peak performance.",
+  whatsappLabel: "Chat on WhatsApp for a Free Quote",
+  copyright: "© 2026 Bufftech Solutions. All rights reserved.",
+};
