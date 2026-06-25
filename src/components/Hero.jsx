@@ -3,7 +3,7 @@ import AnchorLink from "./AnchorLink";
 
 export default function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-title">
+    <section className="hero reveal-on-scroll" aria-labelledby="hero-title">
       <div className="container">
         <div className="hero__content">
           <h1 id="hero-title" className="hero__title">

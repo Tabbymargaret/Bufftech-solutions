@@ -2,7 +2,7 @@ import { ABOUT } from "../data/content";
 
 export default function About() {
   return (
-    <section id="about" className="about" aria-labelledby="about-title">
+    <section id="about" className="about reveal-on-scroll" aria-labelledby="about-title">
       <div className="container about__inner">
         <div className="about__text">
           <span className="section-label">{ABOUT.label}</span>

@@ -3,7 +3,7 @@ import { ValueIcon } from "../icons";
 
 export default function ValueProposition() {
   return (
-    <section className="value" aria-labelledby="value-title">
+    <section className="value reveal-on-scroll" aria-labelledby="value-title">
       <div className="container">
         <header className="value__header">
           <span className="section-label">{VALUE_PROPOSITION.label}</span>

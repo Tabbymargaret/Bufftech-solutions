@@ -34,6 +34,18 @@ export const SERVICES = {
       id: "security",
       category: "Smart Security & Surveillance",
       title: "Advanced Physical Security",
+      summary:
+        "Discreet, professional-grade surveillance and access systems designed for homes, commercial properties, and institutions.",
+      images: [
+        {
+          src: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=85",
+          alt: "Outdoor CCTV camera mounted on a clean contemporary building facade",
+        },
+        {
+          src: "https://images.unsplash.com/photo-1558002038-bb4237b2b05f?auto=format&fit=crop&w=900&q=85",
+          alt: "Premium access control terminal mounted beside a modern glass office door",
+        },
+      ],
       items: [
         {
           icon: "cctv",
@@ -65,6 +77,18 @@ export const SERVICES = {
       id: "it",
       category: "Enterprise IT Solutions",
       title: "Managed IT & Cloud Computing",
+      summary:
+        "Modern IT strategy, cloud infrastructure, identity management, and workplace enablement for resilient operations.",
+      images: [
+        {
+          src: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
+          alt: "Modern corporate office meeting room prepared for technology collaboration",
+        },
+        {
+          src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85",
+          alt: "Professional reviewing cloud computing dashboards on a laptop",
+        },
+      ],
       items: [
         {
           icon: "consulting",
@@ -136,6 +160,33 @@ export const ABOUT = {
     { value: "100+", label: "Projects Delivered" },
     { value: "24/7", label: "Support Available" },
     { value: "100%", label: "Client Focused" },
+  ],
+};
+
+export const TESTIMONIALS = {
+  label: "What Our Clients Say",
+  title: "Trusted by Homes, Businesses, and Institutions across Kenya.",
+  subtitle:
+    "Clients choose Bufftech Solutions for practical guidance, careful installation, and dependable support after deployment.",
+  items: [
+    {
+      quote:
+        "Bufftech handled our CCTV upgrade with excellent planning and a very clean installation. The remote viewing setup has made our daily operations much easier to monitor.",
+      name: "Grace Wanjiru",
+      role: "Operations Manager, Nairobi Logistics Hub",
+    },
+    {
+      quote:
+        "The team installed access control and intercom systems for our home with minimal disruption. Everything was explained clearly and the finish looks professional.",
+      name: "Peter Mwangi",
+      role: "Homeowner, Runda Estate",
+    },
+    {
+      quote:
+        "Their cloud migration support was structured, secure, and well communicated. We improved tenant visibility without slowing down our internal teams.",
+      name: "Amina Patel",
+      role: "Head of IT, Tier-1 Financial Institution",
+    },
   ],
 };
 
