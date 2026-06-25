@@ -133,7 +133,7 @@ export const ABOUT = {
     "Bufftech Solutions delivers integrated IT and physical security services across Nairobi and beyond. We work with homes, businesses, and institutions to design, deploy, and support systems that protect assets and accelerate growth.",
   stats: [
     { value: "10+", label: "Years Experience" },
-    { value: "500+", label: "Projects Delivered" },
+    { value: "100+", label: "Projects Delivered" },
     { value: "24/7", label: "Support Available" },
     { value: "100%", label: "Client Focused" },
   ],
