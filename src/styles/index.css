@@ -405,6 +405,8 @@ ul {
 
 .hero__content {
   max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
 }
 
 .hero__title {
@@ -426,6 +428,7 @@ ul {
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: var(--space-sm);
   margin-top: var(--space-xl);
 }

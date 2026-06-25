@@ -29,6 +29,7 @@ export default function Footer() {
               <a
                 href={SITE.whatsappHref}
                 className="btn btn--whatsapp"
+                onclick="gtag('event', 'whatsapp_reachout', { 'transport_type': 'beacon' });" // Google Analytics Event
                 target="_blank"
                 rel="noopener noreferrer"
               >
