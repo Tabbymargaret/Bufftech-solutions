@@ -1,5 +1,6 @@
 import { NAV_LINKS, SITE } from "../data/content";
 import { useMobileNav } from "../hooks/useMobileNav";
+import officialLogo from "../assets/official logo.svg";
 import AnchorLink from "./AnchorLink";
 
 export default function Header() {
@@ -9,7 +10,7 @@ export default function Header() {
     <header className="header" role="banner">
       <div className="container header__inner">
         <AnchorLink href="#" className="header__logo" aria-label={`${SITE.name} — Home`}>
-          {SITE.name}
+          <img src={officialLogo} alt={SITE.name} className="header__logo-image" />
         </AnchorLink>
 
         <nav className="header__nav" aria-label="Main navigation">

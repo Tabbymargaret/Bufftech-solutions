@@ -254,11 +254,21 @@ ul {
 }
 
 .header__logo {
-  font-size: 1.125rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
   flex-shrink: 0;
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.header__logo:hover {
+  opacity: 0.86;
+  transform: translateY(-1px);
+}
+
+.header__logo-image {
+  width: auto;
+  height: 90px;
+  object-fit: contain;
 }
 
 .header__nav {
