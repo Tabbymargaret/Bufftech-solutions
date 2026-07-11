@@ -1,18 +1,25 @@
 import { FOOTER, SITE } from "../data/content";
 import { IconPhone, IconLocation, IconWhatsApp } from "../icons";
+import Reveal from "./Reveal";
 
 export default function Footer() {
+  const handleWhatsAppClick = () => {
+    if (typeof window !== "undefined" && window.gtag) {
+      window.gtag("event", "whatsapp_reachout", { transport_type: "beacon" });
+    }
+  };
+
   return (
     <footer id="contact" className="footer" role="contentinfo">
       <div className="container">
         <div className="footer__grid">
-          <div className="footer__brand">
+          <Reveal as="div" from="left" className="footer__brand">
             <p className="footer__brand-name">{SITE.name}</p>
             <p className="footer__tagline">{SITE.tagline}</p>
             <p className="footer__desc">{FOOTER.description}</p>
-          </div>
+          </Reveal>
 
-          <div className="footer__contact">
+          <Reveal as="div" from="right" delay={150} className="footer__contact">
             <p className="footer__contact-title">Get in Touch</p>
             <ul className="footer__contact-list">
               <li className="footer__contact-item">
@@ -29,7 +36,7 @@ export default function Footer() {
               <a
                 href={SITE.whatsappHref}
                 className="btn btn--whatsapp"
-                onclick="gtag('event', 'whatsapp_reachout', { 'transport_type': 'beacon' });" // Google Analytics Event
+                onClick={handleWhatsAppClick}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -37,12 +44,12 @@ export default function Footer() {
                 {FOOTER.whatsappLabel}
               </a>
             </div>
-          </div>
+          </Reveal>
         </div>
 
-        <div className="footer__bottom">
+        <Reveal as="div" from="bottom" delay={200} className="footer__bottom">
           <p className="footer__copyright">{FOOTER.copyright}</p>
-        </div>
+        </Reveal>
       </div>
     </footer>
   );

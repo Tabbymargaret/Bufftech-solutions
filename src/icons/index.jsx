@@ -14,8 +14,11 @@ const strokeDefaults = {
 export function IconCctv(props) {
   return (
     <svg {...strokeDefaults} {...props}>
-      <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
-      <circle cx="12" cy="13" r="3" />
+      <path d="M4 16v-2" />
+      <path d="M4 14h2" />
+      <path d="M6 12h11a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5v-1A1.5 1.5 0 0 1 6 12z" />
+      <circle cx="19.5" cy="14.5" r="2" />
+      <circle cx="19.5" cy="14.5" r="0.75" />
     </svg>
   );
 }
@@ -23,8 +26,9 @@ export function IconCctv(props) {
 export function IconLock(props) {
   return (
     <svg {...strokeDefaults} {...props}>
-      <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
-      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <rect x="9" y="11" width="6" height="5" rx="1" />
+      <path d="M10 11V9a2 2 0 0 1 4 0v2" />
     </svg>
   );
 }
@@ -41,8 +45,9 @@ export function IconIntercom(props) {
 export function IconShield(props) {
   return (
     <svg {...strokeDefaults} {...props}>
-      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
-      <path d="m9 12 2 2 4-4" />
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <rect x="9" y="11" width="6" height="5" rx="1" />
+      <path d="M10 11V9a2 2 0 0 1 4 0v2" />
     </svg>
   );
 }
@@ -61,17 +66,36 @@ export function IconConsulting(props) {
 export function IconCloud(props) {
   return (
     <svg {...strokeDefaults} {...props}>
-      <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+      <path d="M7 18a4 4 0 0 1 0-8 4.5 4.5 0 0 1 8.5-1.3A3.5 3.5 0 0 1 18 14.5 3 3 0 0 1 17 18H7z" />
+      <path d="M12 9v6" />
+      <path d="M9.5 10.5 12 8l2.5 2.5" />
+      <path d="M9.5 13.5 12 16l2.5-2.5" />
     </svg>
   );
 }
 
 export function IconMicrosoft365(props) {
   return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className="service-icon--brand"
+      {...props}
+    >
+      <path fill="#0057D9" d="M12 2.5 19.5 7v10L12 21.5 4.5 17V7z" />
+      <path fill="#00C2FF" d="M12 5.5 16.5 8.25v7.5L12 18.5 7.5 15.75V8.25z" />
+      <path fill="#7B3FF2" d="M12 8.25 14.25 9.75v4.5L12 15.75 9.75 14.25v-4.5z" />
+    </svg>
+  );
+}
+
+export function IconCoreView(props) {
+  return (
     <svg {...strokeDefaults} {...props}>
-      <rect width="18" height="18" x="3" y="3" rx="2" />
-      <path d="M3 9h18" />
-      <path d="M9 21V9" />
+      <circle cx="9" cy="12" r="3.5" />
+      <circle cx="15" cy="12" r="3.5" />
     </svg>
   );
 }
@@ -79,8 +103,9 @@ export function IconMicrosoft365(props) {
 export function IconIdentity(props) {
   return (
     <svg {...strokeDefaults} {...props}>
-      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
-      <path d="m9 12 2 2 4-4" />
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <rect x="9" y="11" width="6" height="5" rx="1" />
+      <path d="M10 11V9a2 2 0 0 1 4 0v2" />
     </svg>
   );
 }
@@ -175,6 +200,7 @@ const ICON_MAP = {
   consulting: IconConsulting,
   cloud: IconCloud,
   microsoft365: IconMicrosoft365,
+  coreview: IconCoreView,
   identity: IconIdentity,
   server: IconServer,
   expertTeam: IconExpertTeam,

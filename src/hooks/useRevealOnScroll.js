@@ -1,11 +1,14 @@
 import { useEffect } from "react";
 
+const REVEAL_SELECTOR =
+  ".reveal-on-scroll, .reveal-from-left, .reveal-from-right, .reveal-from-bottom";
+
 /**
  * Applies a visible class when reveal elements enter the viewport.
  */
 export function useRevealOnScroll() {
   useEffect(() => {
-    const elements = document.querySelectorAll(".reveal-on-scroll");
+    const elements = document.querySelectorAll(REVEAL_SELECTOR);
 
     if (!elements.length) return undefined;
 
@@ -18,7 +21,7 @@ export function useRevealOnScroll() {
           }
         });
       },
-      { threshold: 0.16 }
+      { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
     );
 
     elements.forEach((element) => observer.observe(element));

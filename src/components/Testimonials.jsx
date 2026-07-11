@@ -1,4 +1,5 @@
 import { TESTIMONIALS } from "../data/content";
+import Reveal from "./Reveal";
 
 function RatingStars() {
   return (
@@ -14,30 +15,32 @@ function RatingStars() {
 
 export default function Testimonials() {
   return (
-    <section className="testimonials reveal-on-scroll" aria-labelledby="testimonials-title">
+    <section className="testimonials" aria-labelledby="testimonials-title">
       <div className="container">
-        <header className="testimonials__header">
+        <Reveal as="header" from="bottom" className="testimonials__header">
           <span className="section-label">{TESTIMONIALS.label}</span>
           <h2 id="testimonials-title" className="section-title">
             {TESTIMONIALS.title}
           </h2>
           <p className="section-subtitle">{TESTIMONIALS.subtitle}</p>
-        </header>
+        </Reveal>
 
         <div className="testimonials__grid">
           {TESTIMONIALS.items.map((testimonial, index) => (
-            <article
+            <Reveal
               key={testimonial.name}
+              as="article"
+              from={index % 2 === 0 ? "left" : "right"}
+              delay={index * 120}
               className="testimonial-card"
-              style={{ "--reveal-delay": `${index * 120}ms` }}
             >
               <RatingStars />
-              <p className="testimonial-card__quote">“{testimonial.quote}”</p>
+              <p className="testimonial-card__quote">"{testimonial.quote}"</p>
               <footer className="testimonial-card__author">
                 <strong>{testimonial.name}</strong>
                 <span>{testimonial.role}</span>
               </footer>
-            </article>
+            </Reveal>
           ))}
         </div>
       </div>

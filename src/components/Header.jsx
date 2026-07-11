@@ -2,6 +2,7 @@ import { NAV_LINKS, SITE } from "../data/content";
 import { useMobileNav } from "../hooks/useMobileNav";
 import officialLogo from "../assets/official logo.svg";
 import AnchorLink from "./AnchorLink";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Header() {
   const { isOpen, toggle, close, toggleRef } = useMobileNav();
@@ -22,6 +23,7 @@ export default function Header() {
         </nav>
 
         <div className="header__actions">
+          <ThemeToggle />
           <AnchorLink href="#contact" className="btn btn--primary btn--nav header__cta">
             Get Free Quote
           </AnchorLink>

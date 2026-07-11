@@ -1,9 +1,15 @@
 import { SERVICES } from "../data/content";
 import { ServiceIcon } from "../icons";
+import Reveal from "./Reveal";
 
-function ServiceItem({ icon, title, description }) {
+function ServiceItem({ icon, title, description, index }) {
   return (
-    <li className="service-item">
+    <Reveal
+      as="li"
+      from={index % 2 === 0 ? "left" : "right"}
+      delay={index * 80}
+      className="service-item"
+    >
       <div className="service-item__icon" aria-hidden="true">
         <ServiceIcon name={icon} />
       </div>
@@ -11,7 +17,7 @@ function ServiceItem({ icon, title, description }) {
         <h4 className="service-item__title">{title}</h4>
         <p className="service-item__desc">{description}</p>
       </div>
-    </li>
+    </Reveal>
   );
 }
 
@@ -31,9 +37,17 @@ function ServiceMedia({ images, title }) {
   );
 }
 
-function ServiceCard({ id, category, title, summary, images, items }) {
+function ServiceCard({ id, category, title, summary, images, items, index }) {
+  const from = index % 2 === 0 ? "left" : "right";
+
   return (
-    <article className="service-card" aria-labelledby={`${id}-title`}>
+    <Reveal
+      as="article"
+      from={from}
+      delay={index * 100}
+      className="service-card"
+      aria-labelledby={`${id}-title`}
+    >
       <ServiceMedia images={images} title={title} />
       <header className="service-card__header">
         <p className="service-card__category">{category}</p>
@@ -43,33 +57,29 @@ function ServiceCard({ id, category, title, summary, images, items }) {
         <p className="service-card__summary">{summary}</p>
       </header>
       <ul className="service-card__list">
-        {items.map((item) => (
-          <ServiceItem key={item.title} {...item} />
+        {items.map((item, itemIndex) => (
+          <ServiceItem key={item.title} {...item} index={itemIndex} />
         ))}
       </ul>
-    </article>
+    </Reveal>
   );
 }
 
 export default function Services() {
   return (
-    <section
-      id="services"
-      className="services reveal-on-scroll"
-      aria-labelledby="services-title"
-    >
+    <section id="services" className="services" aria-labelledby="services-title">
       <div className="container">
-        <header className="services__header">
+        <Reveal as="header" from="bottom" className="services__header">
           <span className="section-label">{SERVICES.label}</span>
           <h2 id="services-title" className="section-title">
             {SERVICES.title}
           </h2>
           <p className="section-subtitle">{SERVICES.subtitle}</p>
-        </header>
+        </Reveal>
 
         <div className="services__grid">
-          {SERVICES.groups.map((group) => (
-            <ServiceCard key={group.id} {...group} />
+          {SERVICES.groups.map((group, index) => (
+            <ServiceCard key={group.id} {...group} index={index} />
           ))}
         </div>
       </div>

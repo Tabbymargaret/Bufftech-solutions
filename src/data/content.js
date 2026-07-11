@@ -11,6 +11,7 @@ export const SITE = {
 };
 
 export const NAV_LINKS = [
+  { label: "Home", href: "#" },
   { label: "Services", href: "#services" },
   { label: "About Us", href: "#about" },
   { label: "Contact", href: "#contact" },
@@ -102,9 +103,15 @@ export const SERVICES = {
         },
         {
           icon: "microsoft365",
-          title: "Microsoft 365 & CoreView Management",
+          title: "Microsoft 365 Solutions",
           description:
-            "Boost productivity and optimize/secure your tenant environment.",
+            "Boost productivity with secure collaboration, email, and workplace tools.",
+        },
+        {
+          icon: "coreview",
+          title: "CoreView Administration",
+          description:
+            "Optimize and secure your Microsoft 365 tenant with advanced governance.",
         },
         {
           icon: "identity",
