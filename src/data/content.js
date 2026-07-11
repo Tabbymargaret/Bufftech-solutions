@@ -1,5 +1,8 @@
 /** Site-wide content and configuration */
 
+import posterCctv from "../assets/security-cctv.png";
+import posterAccessControl from "../assets/security-access-control.png";
+
 export const SITE = {
   name: "Bufftech Solutions",
   tagline: "Quality Products. Professional Service. Total Protection.",
@@ -39,12 +42,12 @@ export const SERVICES = {
         "Discreet, professional-grade surveillance and access systems designed for homes, commercial properties, and institutions.",
       images: [
         {
-          src: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=85",
-          alt: "Outdoor CCTV camera mounted on a clean contemporary building facade",
+          src: posterCctv,
+          alt: "Bufftech Solutions CCTV security systems for homes, businesses, and institutions in Kenya",
         },
         {
-          src: "https://images.unsplash.com/photo-1558002038-bb4237b2b05f?auto=format&fit=crop&w=900&q=85",
-          alt: "Premium access control terminal mounted beside a modern glass office door",
+          src: posterAccessControl,
+          alt: "Vandal-proof access control terminal with fingerprint, PIN, and card authentication",
         },
       ],
       items: [
@@ -82,12 +85,12 @@ export const SERVICES = {
         "Modern IT strategy, cloud infrastructure, identity management, and workplace enablement for resilient operations.",
       images: [
         {
-          src: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-          alt: "Modern corporate office meeting room prepared for technology collaboration",
+          src: "https://images.unsplash.com/photo-1573164574511-73c773193279?auto=format&fit=crop&w=1200&q=85",
+          alt: "African technology professionals collaborating in a modern office workspace",
         },
         {
-          src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85",
-          alt: "Professional reviewing cloud computing dashboards on a laptop",
+          src: "https://images.unsplash.com/photo-1679117349740-c46c819d0373?auto=format&fit=crop&w=900&q=85",
+          alt: "African businessman in a suit using his phone during a workday in Nairobi",
         },
       ],
       items: [
